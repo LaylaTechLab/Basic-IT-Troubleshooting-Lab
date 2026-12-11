@@ -19,3 +19,20 @@ Google Docs
 GitHub
 What I Learned
 This project helped me practice approaching technical problems step by step, starting with simple checks before moving to more advanced troubleshooting or escalation.
+## Troubleshooting Example: Slow Computer
+
+**Problem:** A computer is running slowly.
+
+**Investigation:** Check running applications and processes using Windows Task Manager.
+
+**Troubleshooting Steps:**
+1. Open Task Manager.
+2. Review running applications and processes.
+3. Identify an unresponsive application.
+4. Use End Task when appropriate.
+
+**Skills Demonstrated:**
+- Windows troubleshooting
+- Process management
+- Problem identification
+- Step-by-step technical support
